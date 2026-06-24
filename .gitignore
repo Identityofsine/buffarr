@@ -1,0 +1,59 @@
+
+# -----------------------------------------------------------------------------
+# Go Binaries and Build Artifacts
+# -----------------------------------------------------------------------------
+# Compiled applications (OS-specific extensions)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Compiled binaries without extensions (common on Linux/macOS)
+# If your build output goes to a specific folder, uncomment the line below:
+# /bin/
+# /dist/
+
+# -----------------------------------------------------------------------------
+# Test and Coverage Artifacts
+# -----------------------------------------------------------------------------
+# Test binaries built via 'go test -c'
+*.test
+
+# Code coverage profiles
+*.out
+*.coverprofile
+profile.cov
+
+# -----------------------------------------------------------------------------
+# Go Workspace and Dependencies
+# -----------------------------------------------------------------------------
+# Go multi-module workspace files
+go.work
+go.work.sum
+
+# Dependency directory 
+# Only uncomment this if you explicitly use 'go mod vendor' and don't want to commit dependencies
+# vendor/
+
+# -----------------------------------------------------------------------------
+# Secrets and Environment Variables
+# -----------------------------------------------------------------------------
+.env
+.env.local
+.env.*.local
+
+# -----------------------------------------------------------------------------
+# IDEs and Text Editors (Optional but highly recommended)
+# -----------------------------------------------------------------------------
+# JetBrains / GoLand
+.idea/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Temporary files
+*.swp
+*~
+.DS_Store
